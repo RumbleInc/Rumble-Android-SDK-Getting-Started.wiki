@@ -120,3 +120,29 @@ ContentBI.sendAggregatedAdEvent();
 ```
 Sends all events accumulated during session. (for example call this method on app exit)
 Once called, a new accumulation session starts by calling addAggregatedAdEvent(...)
+
+
+
+###sendChannelChangedEvent
+```sh
+ContentBI.sendChannelChangedEvent("Latest News","State",false,"/news/latest");
+```
+Notify of swiping between channels event
+
+**Parameters:**
+* itemID: article identifier
+* channelState: channel state (free text)
+* isFromTicker: true/false
+* subSectionsPath: flat hierarchy of sub channels
+
+###sendChannelChosenEvent
+```sh
+ContentBI.sendChannelChosenEvent("Latest News","State",false,"/news/latest");
+```
+Notify of choosing a specific channel on the channels sidebar
+
+**Parameters:**
+* itemID: article identifier
+* channelState: channel state (free text)
+* isFromTicker: true/false
+* subSectionsPath: flat hierarchy of sub channels
