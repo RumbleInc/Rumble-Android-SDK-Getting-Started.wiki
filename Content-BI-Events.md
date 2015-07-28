@@ -91,7 +91,7 @@ Notifies of an advertisement being clicked.
 * articleID: article identifier
 * videoUrl: video url
 
-###sendVideoADStartedEvent
+###sendSyndicationLinkClickEvent
 ```sh
 ContentBI.sendSyndicationLinkClickEvent("http://outbrain.com/link132", "Outbrain");
 ```
