@@ -113,6 +113,8 @@ Logging Ad oriented events. This method is part of a 2 phase event submission wh
 **Parameters:**
 * eventName: should be one of the following list of events supporting accumulation: "AdFailed","AdFilled", "AdRequested", "AdTimeout"
 * adRequest: Object implementing the {@link IAdRequest} interface is used to retrieve ad metadata.
+* article  Object implementing the IArticle interface is used to retrieve basic article metadata.
+
 
 ####sendAggregatedAdEvent
 ```sh
