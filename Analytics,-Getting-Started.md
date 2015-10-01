@@ -83,7 +83,7 @@ public class MyApplication extends Application {
 ```
 ######Parameters:
 1. appID - (String) is the key of your title. to get one follow instructions at url http://xxxxx.com
-1. isProduction - (boolean) in case you have access to Rumble QA account during rump-up period, set this to true, otherwise false
+1. isProduction - (boolean) in case you have access to Rumble QA account during rump-up period, set this to false, otherwise true
 
 ###Activity Adjustments
 ***
